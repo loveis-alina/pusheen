@@ -79,7 +79,7 @@ export const ALBUM_SPREADS: MemorySpread[] = [
     id: 'first-photo',
     title: 'Наше первое фото',
     dateBadge: '2026 / 08 / 07',
-    text: 'Наша первая совместная фотография :3',
+    text: 'Наша самая любимая совместная фотография :3',
     photos: [
       {
         src: './photos/first_photo.jpg',
